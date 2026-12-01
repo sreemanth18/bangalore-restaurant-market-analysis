@@ -1,0 +1,45 @@
+Bangalore Restaurant Market Analysis
+
+1. Project Overview
+
+This project analyses restaurant data in Bangalore using Python and Data Analytics.
+
+2. Tools Used
+
+- Python
+- Pandas
+- Matplotlib
+- CSV Dataset
+
+3. Dataset Description
+
+The dataset contains 7 sample restaurants with the following details:
+
+- Restaurant Name
+- Location
+- Cuisine
+- Rating
+- Average Cost
+
+4. Key Findings
+
+- Total restaurants analysed: 7
+- Average restaurant rating: 4.3
+- Highest-rated restaurant: Toit (4.6)
+- Highest average cost: Toit (₹1,500)
+- Lowest average cost: CTR (₹300)
+- South Indian and Biryani cuisines have the highest representation, with 2 restaurants each.
+
+5. Visualizations
+
+Three graphs were created:
+
+1. Restaurants by Cuisine
+2. Restaurant Ratings Comparison
+3. Restaurant Average Cost Comparison
+
+6. Conclusion
+
+This project demonstrates how Python can be used to analyse restaurant data, calculate useful statistics and create visualizations.
+
+Note: The dataset contains sample practice data and does not represent verified live Bangalore restaurant market information.
